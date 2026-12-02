@@ -1,0 +1,6 @@
+product_id,product_name,category,price,stock
+1,Laptop,Electronics,60000,50
+2,Smartphone,Electronics,30000,100
+3,Headphones,Accessories,2000,200
+4,Office Chair,Furniture,8000,40
+5,Keyboard,Accessories,1500,150
